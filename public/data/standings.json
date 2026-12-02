@@ -4,39 +4,39 @@
       "driverCode": "ANT",
       "driverName": "Andrea Kimi Antonelli",
       "team": "Mercedes",
-      "points": 402.0,
-      "wins": 9,
+      "points": 427.0,
+      "wins": 10,
       "position": 1
     },
     {
       "driverCode": "VER",
       "driverName": "Max Verstappen",
       "team": "Red Bull",
-      "points": 304.0,
+      "points": 316.0,
       "wins": 4,
       "position": 2
-    },
-    {
-      "driverCode": "HAM",
-      "driverName": "Lewis Hamilton",
-      "team": "Ferrari",
-      "points": 267.0,
-      "wins": 1,
-      "position": 3
     },
     {
       "driverCode": "RUS",
       "driverName": "George Russell",
       "team": "Mercedes",
-      "points": 264.0,
+      "points": 282.0,
       "wins": 3,
+      "position": 3
+    },
+    {
+      "driverCode": "HAM",
+      "driverName": "Lewis Hamilton",
+      "team": "Ferrari",
+      "points": 275.0,
+      "wins": 1,
       "position": 4
     },
     {
       "driverCode": "NOR",
       "driverName": "Lando Norris",
       "team": "McLaren",
-      "points": 264.0,
+      "points": 274.0,
       "wins": 3,
       "position": 5
     },
@@ -44,7 +44,7 @@
       "driverCode": "LEC",
       "driverName": "Charles Leclerc",
       "team": "Ferrari",
-      "points": 250.0,
+      "points": 256.0,
       "wins": 1,
       "position": 6
     },
@@ -52,7 +52,7 @@
       "driverCode": "PIA",
       "driverName": "Oscar Piastri",
       "team": "McLaren",
-      "points": 167.0,
+      "points": 182.0,
       "wins": 0,
       "position": 7
     },
@@ -60,7 +60,7 @@
       "driverCode": "HAD",
       "driverName": "Isack Hadjar",
       "team": "Red Bull",
-      "points": 122.0,
+      "points": 126.0,
       "wins": 0,
       "position": 8
     },
@@ -68,7 +68,7 @@
       "driverCode": "LAW",
       "driverName": "Liam Lawson",
       "team": "RB F1 Team",
-      "points": 89.0,
+      "points": 91.0,
       "wins": 0,
       "position": 9
     },
@@ -108,7 +108,7 @@
       "driverCode": "BOR",
       "driverName": "Gabriel Bortoleto",
       "team": "Audi",
-      "points": 14.0,
+      "points": 15.0,
       "wins": 0,
       "position": 14
     },
@@ -201,7 +201,7 @@
       "position": 25
     }
   ],
-  "generated_at": "2026-11-24T16:58:34Z",
+  "generated_at": "2026-12-02T01:04:22Z",
   "source_check": {
     "mismatch": false,
     "details": []
@@ -809,111 +809,142 @@
         "PER": 0.0,
         "CAM": 0.0
       }
+    },
+    {
+      "round": 22,
+      "raceName": "Qatar Grand Prix",
+      "points": {
+        "ANT": 427.0,
+        "VER": 316.0,
+        "RUS": 282.0,
+        "HAM": 275.0,
+        "NOR": 274.0,
+        "LEC": 256.0,
+        "PIA": 182.0,
+        "HAD": 126.0,
+        "LAW": 91.0,
+        "GAS": 52.0,
+        "LIN": 38.0,
+        "COL": 35.0,
+        "BEA": 23.0,
+        "BOR": 15.0,
+        "HUL": 14.0,
+        "SAI": 11.0,
+        "OCO": 7.0,
+        "ALO": 7.0,
+        "ALB": 5.0,
+        "TSU": 1.0,
+        "HIR": 1.0,
+        "STR": 0.0,
+        "BOT": 0.0,
+        "PER": 0.0,
+        "CAM": 0.0
+      }
     }
   ],
   "elimination": {
-    "remainingRounds": 2,
-    "remainingMaxPoints": 50,
-    "leaderPoints": 402.0,
+    "remainingRounds": 1,
+    "remainingMaxPoints": 25,
+    "leaderPoints": 427.0,
     "drivers": {
       "ANT": {
         "maxPossible": 452.0,
         "eliminated": false
       },
       "VER": {
-        "maxPossible": 354.0,
-        "eliminated": true
-      },
-      "HAM": {
-        "maxPossible": 317.0,
+        "maxPossible": 341.0,
         "eliminated": true
       },
       "RUS": {
-        "maxPossible": 314.0,
+        "maxPossible": 307.0,
         "eliminated": true
       },
-      "NOR": {
-        "maxPossible": 314.0,
-        "eliminated": true
-      },
-      "LEC": {
+      "HAM": {
         "maxPossible": 300.0,
         "eliminated": true
       },
+      "NOR": {
+        "maxPossible": 299.0,
+        "eliminated": true
+      },
+      "LEC": {
+        "maxPossible": 281.0,
+        "eliminated": true
+      },
       "PIA": {
-        "maxPossible": 217.0,
+        "maxPossible": 207.0,
         "eliminated": true
       },
       "HAD": {
-        "maxPossible": 172.0,
+        "maxPossible": 151.0,
         "eliminated": true
       },
       "LAW": {
-        "maxPossible": 139.0,
+        "maxPossible": 116.0,
         "eliminated": true
       },
       "GAS": {
-        "maxPossible": 102.0,
+        "maxPossible": 77.0,
         "eliminated": true
       },
       "LIN": {
-        "maxPossible": 88.0,
+        "maxPossible": 63.0,
         "eliminated": true
       },
       "COL": {
-        "maxPossible": 85.0,
+        "maxPossible": 60.0,
         "eliminated": true
       },
       "BEA": {
-        "maxPossible": 73.0,
+        "maxPossible": 48.0,
         "eliminated": true
       },
       "BOR": {
-        "maxPossible": 64.0,
+        "maxPossible": 40.0,
         "eliminated": true
       },
       "HUL": {
-        "maxPossible": 64.0,
+        "maxPossible": 39.0,
         "eliminated": true
       },
       "SAI": {
-        "maxPossible": 61.0,
+        "maxPossible": 36.0,
         "eliminated": true
       },
       "OCO": {
-        "maxPossible": 57.0,
+        "maxPossible": 32.0,
         "eliminated": true
       },
       "ALO": {
-        "maxPossible": 57.0,
+        "maxPossible": 32.0,
         "eliminated": true
       },
       "ALB": {
-        "maxPossible": 55.0,
+        "maxPossible": 30.0,
         "eliminated": true
       },
       "TSU": {
-        "maxPossible": 51.0,
+        "maxPossible": 26.0,
         "eliminated": true
       },
       "HIR": {
-        "maxPossible": 51.0,
+        "maxPossible": 26.0,
         "eliminated": true
       },
       "STR": {
-        "maxPossible": 50.0,
+        "maxPossible": 25.0,
         "eliminated": true
       },
       "BOT": {
-        "maxPossible": 50.0,
+        "maxPossible": 25.0,
         "eliminated": true
       },
       "PER": {
-        "maxPossible": 50.0,
+        "maxPossible": 25.0,
         "eliminated": true
       },
       "CAM": {
-        "maxPossible": 50.0,
+        "maxPossible": 25.0,
         "eliminated": true
       }
     }
